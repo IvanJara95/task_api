@@ -1,0 +1,42 @@
+2025-11-10 18:57:53,501 [INFO] App started successfully
+2025-11-10 18:57:57,791 [INFO] App started successfully
+2025-11-10 19:03:16,265 [INFO] App started successfully
+2025-11-11 17:18:41,819 [INFO] User created: kajsd@kjd.com
+2025-11-11 17:32:31,553 [WARNING] Attempt to create duplicated email: kajsd@kjd.com
+2025-11-11 17:32:38,428 [INFO] User created: aoisdusad@kjd.com
+2025-11-11 17:54:23,193 [INFO] User created: aoisduqwead@kjd.com
+2025-11-18 16:52:54,744 [INFO] App started successfully
+2025-11-18 16:53:10,955 [INFO] Healthcheck OK
+2025-11-18 16:53:36,565 [INFO] App started successfully
+2025-11-18 16:53:49,229 [INFO] Category created: lapiz
+2025-11-18 16:54:20,766 [INFO] Category created: silla
+2025-11-18 16:56:38,384 [INFO] App started successfully
+2025-11-18 16:56:41,272 [INFO] Category retrieved by id: silla
+2025-11-18 16:58:30,449 [INFO] App started successfully
+2025-11-18 16:58:48,872 [INFO] Category updated: goma
+2025-11-18 17:00:01,563 [INFO] App started successfully
+2025-11-18 17:00:17,180 [INFO] Category deleted: silla
+2025-11-18 17:01:57,557 [INFO] App started successfully
+2025-11-18 17:03:51,373 [INFO] App started successfully
+2025-11-18 17:05:10,142 [INFO] App started successfully
+2025-11-18 17:08:47,346 [INFO] Category created: linco
+2025-11-18 17:08:54,720 [INFO] Category retrieved by id: linco
+2025-11-18 17:09:09,951 [INFO] Category updated: linco
+2025-11-18 17:09:17,346 [INFO] Category retrieved by id: linco
+2025-11-18 17:09:26,958 [INFO] Category deleted: linco
+2025-11-18 17:17:50,958 [INFO] App started successfully
+2025-11-18 17:18:24,633 [INFO] Category created: probando
+2025-11-18 17:19:24,269 [INFO] App started successfully
+2025-11-18 17:20:05,881 [INFO] App started successfully
+2025-11-18 17:20:30,208 [INFO] Category retrieved by id: probando
+2025-11-18 17:20:33,783 [INFO] Category retrieved by id: goma
+2025-11-18 17:20:48,248 [INFO] Category updated: lasjkd
+2025-11-18 17:21:11,538 [INFO] Category deleted: goma
+2025-11-18 17:22:29,368 [INFO] App started successfully
+2025-11-18 17:22:51,991 [INFO] App started successfully
+2025-11-18 17:23:14,706 [INFO] App started successfully
+2025-11-18 17:23:20,676 [INFO] Retrieved all categories [<app.models.category_model.Category object at 0x10719f380>]
+2025-11-18 17:23:23,360 [INFO] Retrieved all categories [<app.models.category_model.Category object at 0x107201950>]
+2025-11-18 17:36:46,032 [INFO] App started successfully
+2025-11-18 17:37:02,397 [INFO] Retrieved all categories [<app.models.category_model.Category object at 0x12149f0e0>]
+2025-11-18 17:37:13,659 [INFO] Category created: wena
